@@ -1,0 +1,9 @@
+{
+  "manifest_version": 3,
+  "name": "本地翻译",
+  "version": "1.0",
+  "description": "单按一下 Control：有选中文字就翻译选中部分，否则翻译鼠标所指的段落；再按一次收起。模型在本机运行。",
+  "host_permissions": ["http://127.0.0.1:18099/*"],
+  "background": { "service_worker": "background.js" },
+  "content_scripts": [{ "matches": ["<all_urls>"], "js": ["content.js"], "run_at": "document_idle", "all_frames": true }]
+}
