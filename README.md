@@ -14,7 +14,7 @@
 git clone https://github.com/flower418/ane-translate && cd ane-translate && ./install.sh
 ```
 
-需要 M4、16 GB 内存、macOS 15 以上、[Homebrew](https://brew.sh) 和 Xcode 命令行工具。会下载 5.6 GB 权重，装完占约 6 GB。只在 M4 上测试过。
+需要 M4、16 GB 内存、macOS 15 以上、[Homebrew](https://brew.sh) 和 Xcode 命令行工具。会下载 5.6 GB 权重，装完占约 6 GB。只在 M4 上测试过。国内直连 GitHub 可能下不动，需要代理；中断后重新运行会接着下。
 
 然后装插件：Chrome 打开 `chrome://extensions` → 开发者模式 → 加载已解压的扩展程序 → 选 `extension/` 文件夹。
 
