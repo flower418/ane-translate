@@ -35,10 +35,10 @@ def save(name, h, label, parts):
 
 # 1. 速度：左边首字，右边全文
 D = [('短文章', 0.19, 1.47, 3.33, 15.40), ('论文摘要', 0.10, 1.09, 2.48, 10.62), ('技术博客', 0.09, 0.97, 2.95, 9.21), ('推文', 0.16, 0.34, 1.56, 2.15)]
-p = [text(28, 42, '比原版 llama.cpp：出字最多快 11 倍，译完最多快 4.6 倍', 22, weight=700),
+p = [text(28, 42, '推理加速最高 4.6×', 22, weight=700),
      '<rect x="28" y="58" width="12" height="12" rx="3" fill="{us}"/>', text(46, 69, '本项目', 14, 'sub'),
-     '<rect x="110" y="58" width="12" height="12" rx="3" fill="{them}"/>', text(128, 69, '原版 llama.cpp', 14, 'sub'),
-     text(100, 106, '出第一个字（秒）', 15, weight=600), text(490, 106, '全部译完（秒）', 15, weight=600)]
+     '<rect x="110" y="58" width="12" height="12" rx="3" fill="{them}"/>', text(128, 69, 'llama.cpp', 14, 'sub'),
+     text(100, 106, '首 Token 延迟 TTFT（秒）', 15, weight=600), text(490, 106, '端到端延迟（秒）', 15, weight=600)]
 for i, (n, fa, fb, a, b) in enumerate(D):
     y = 122 + 62 * i
     p.append(text(86, y + 27, n, 15, anchor='end'))

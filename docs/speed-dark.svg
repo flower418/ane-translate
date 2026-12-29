@@ -1,12 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 378" role="img" aria-label="本项目与原版 llama.cpp 的首字时间和全文用时对比" font-family="-apple-system,BlinkMacSystemFont,PingFang SC,Microsoft YaHei,Noto Sans CJK SC,Segoe UI,sans-serif">
 <rect width="880" height="378" rx="12" fill="#0d1117"/>
-<text x="28.0" y="42.0" font-size="22" font-weight="700" text-anchor="start" fill="#efefef">比原版 llama.cpp：出字最多快 11 倍，译完最多快 4.6 倍</text>
+<text x="28.0" y="42.0" font-size="22" font-weight="700" text-anchor="start" fill="#efefef">推理加速最高 4.6×</text>
 <rect x="28" y="58" width="12" height="12" rx="3" fill="#338ced"/>
 <text x="46.0" y="69.0" font-size="14" font-weight="400" text-anchor="start" fill="#9c9c9c">本项目</text>
 <rect x="110" y="58" width="12" height="12" rx="3" fill="#5b636e"/>
-<text x="128.0" y="69.0" font-size="14" font-weight="400" text-anchor="start" fill="#9c9c9c">原版 llama.cpp</text>
-<text x="100.0" y="106.0" font-size="15" font-weight="600" text-anchor="start" fill="#efefef">出第一个字（秒）</text>
-<text x="490.0" y="106.0" font-size="15" font-weight="600" text-anchor="start" fill="#efefef">全部译完（秒）</text>
+<text x="128.0" y="69.0" font-size="14" font-weight="400" text-anchor="start" fill="#9c9c9c">llama.cpp</text>
+<text x="100.0" y="106.0" font-size="15" font-weight="600" text-anchor="start" fill="#efefef">首 Token 延迟 TTFT（秒）</text>
+<text x="490.0" y="106.0" font-size="15" font-weight="600" text-anchor="start" fill="#efefef">端到端延迟（秒）</text>
 <text x="86.0" y="149.0" font-size="15" font-weight="400" text-anchor="end" fill="#efefef">短文章</text>
 <path d="M100 122h23.1a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4h-23.1z" fill="#338ced"/>
 <text x="135.1" y="136.0" font-size="14" font-weight="700" text-anchor="start" fill="#efefef">0.19</text>
