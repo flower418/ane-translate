@@ -2,11 +2,11 @@
 
 在 MacBook Air 上本地运行的翻译工具。
 
-使用腾讯的 7B 模型 Hy-MT3。我们为 M4 重新写了推理引擎，让神经引擎和 GPU 一起工作。
+使用腾讯的 7B 翻译模型 Hy-MT3。我们为 M4 芯片重写了推理引擎，使其得到大幅提速。
 
 ## 速度
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="docs/speed-dark.svg"><img src="docs/speed-light.svg" alt="首字时间和全文用时：本项目与原版 llama.cpp 对比"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="docs/speed-dark.svg"><img src="docs/speed-light.svg" alt="首字延时和全文用时"></picture>
 
 ## 翻译质量
 
