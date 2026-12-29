@@ -1,12 +1,12 @@
 // 单按一下 Control：有选中文字就只翻译选中的部分（浮窗显示），否则翻译鼠标所指的段落；再按一次收起
 (() => {
-  if (window.__dsx) return;
-  window.__dsx = true;
+  if (window.__anet) return;
+  window.__anet = true;
 
   const style = document.createElement('style');
   style.textContent =
-    '.dsx-tr{display:block;margin-top:.25em;opacity:.85;white-space:pre-line}.dsx-err{color:#c00!important}' +
-    '.dsx-pop{position:fixed;z-index:2147483647;max-width:360px;padding:6px 10px;border-radius:6px;' +
+    '.anet-tr{display:block;margin-top:.25em;opacity:.85;white-space:pre-line}.anet-err{color:#c00!important}' +
+    '.anet-pop{position:fixed;z-index:2147483647;max-width:360px;padding:6px 10px;border-radius:6px;' +
     'background:#fff;color:#222;font:14px/1.5 system-ui,sans-serif;white-space:pre-line;max-height:60vh;overflow:auto;box-shadow:0 2px 12px rgba(0,0,0,.25)}';
   (document.head || document.documentElement).appendChild(style);
 
@@ -21,7 +21,7 @@
   function paragraphAt(x, y) {
     let el = document.elementFromPoint(x, y);
     if (!el) return null;
-    const tr = el.closest('.dsx-tr');
+    const tr = el.closest('.anet-tr');
     if (tr) return tr.parentElement;
     while (el && el !== document.body && !isBlock(el)) el = el.parentElement;
     return el && el !== document.body && el !== document.documentElement ? el : null;
@@ -35,7 +35,7 @@
     let text = '';
     const walk = (n) => {
       if (n.nodeType === 3) { text += n.data.replace(/\s+/g, ' '); return; }
-      if (n.nodeType !== 1 || n.matches('.dsx-tr,script,style,noscript')) return;
+      if (n.nodeType !== 1 || n.matches('.anet-tr,script,style,noscript')) return;
       if (n.matches(MATH)) { text += '⟦' + math.push(n) + '⟧'; return; }
       if (n.tagName === 'BR') { text += '\n'; return; }
       if (getComputedStyle(n).display === 'none') return;
@@ -57,11 +57,11 @@
 
   function request(text, node, math = []) {
     const port = chrome.runtime.connect();
-    node.dsxPort = port;
+    node.anetPort = port;
     port.onMessage.addListener((m) => {
       if (m.t) render(node, m.t, math);
       if (m.error) {
-        node.classList.add('dsx-err');
+        node.classList.add('anet-err');
         node.textContent = '[翻译失败] ' + m.error;
       }
       if (m.end || m.error) port.disconnect();
@@ -70,7 +70,7 @@
   }
 
   function drop(node) {
-    node.dsxPort.disconnect();
+    node.anetPort.disconnect();
     node.remove();
   }
 
@@ -82,7 +82,7 @@
   function translateSelection(sel) {
     const r = sel.getRangeAt(0).getBoundingClientRect();
     pop = document.createElement('div');
-    pop.className = 'dsx-pop';
+    pop.className = 'anet-pop';
     pop.textContent = '…';
     pop.style.left = Math.max(4, Math.min(r.left, innerWidth - 370)) + 'px';
     pop.style.top = (r.bottom + 6 + 80 > innerHeight ? Math.max(4, r.top - 86) : r.bottom + 6) + 'px';
@@ -96,12 +96,12 @@
     if (sel && !sel.isCollapsed && sel.toString().trim()) return translateSelection(sel);
     const el = paragraphAt(mx, my);
     if (!el) return;
-    const old = el.querySelector(':scope > .dsx-tr');
+    const old = el.querySelector(':scope > .anet-tr');
     if (old) return drop(old);
     const { text, math } = extract(el);
     if (!text) return;
     const s = document.createElement('font');
-    s.className = 'dsx-tr';
+    s.className = 'anet-tr';
     s.textContent = '…';
     el.appendChild(s);
     request(text, s, math);

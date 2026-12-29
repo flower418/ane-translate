@@ -1,0 +1,9 @@
+ane-translate
+Copyright 2026 flower418
+
+Release 里的权重由腾讯混元的 Hy-MT3-7B 和 Hy-MT3-1.8B 转换而来（Apache License 2.0，
+https://huggingface.co/tencent/Hy-MT3-7B ）。所做的修改：7B 量化为 4-bit 查找表并转换成
+Core ML 格式；1.8B 重新量化为 Q4_0 GGUF。
+
+engine/third_party：cpp-httplib（MIT，Copyright Yuji Hirose）、nlohmann/json（MIT，Copyright Niels Lohmann）。
+运行时链接 llama.cpp / ggml（MIT）。

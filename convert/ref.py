@@ -1,7 +1,7 @@
-# 逐层流式的 numpy float32 参考实现：给出标准答案、激活统计；可替换为量化权重比较
+# 逐层流式的 MLX 参考实现：标准答案、激活统计；也可换成量化后的权重来比较
 import json,numpy as np,time,struct,mmap
 from tokenizers import Tokenizer
-HF='../hf/'; IDX=json.load(open(HF+'model.safetensors.index.json'))['weight_map']; _m={}
+HF='hf/'; IDX=json.load(open(HF+'model.safetensors.index.json'))['weight_map']; _m={}
 def raw(name):
     f=IDX[name]
     if f not in _m:
