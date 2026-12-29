@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 350" role="img" aria-label="翻译用时对比：本项目比原版 llama.cpp 快 1.4 到 4.6 倍" font-family="-apple-system,BlinkMacSystemFont,PingFang SC,Microsoft YaHei,Noto Sans CJK SC,Segoe UI,sans-serif">
+<rect width="880" height="350" rx="12" fill="#0d1117"/>
+<text x="28.0" y="42.0" font-size="22" font-weight="700" text-anchor="start" fill="#efefef">同一台 MacBook Air，快到 4.6 倍</text>
+<text x="28.0" y="66.0" font-size="14" font-weight="400" text-anchor="start" fill="#9c9c9c">翻译用时，秒</text>
+<rect x="640" y="52" width="12" height="12" rx="3" fill="#338ced"/>
+<text x="658.0" y="63.0" font-size="14" font-weight="400" text-anchor="start" fill="#9c9c9c">本项目</text>
+<rect x="722" y="52" width="12" height="12" rx="3" fill="#5b636e"/>
+<text x="740.0" y="63.0" font-size="14" font-weight="400" text-anchor="start" fill="#9c9c9c">原版 llama.cpp</text>
+<text x="116.0" y="124.0" font-size="15" font-weight="400" text-anchor="end" fill="#efefef">短文章</text>
+<path d="M130 96h117.1a4 4 0 0 1 4 4v12a4 4 0 0 1 -4 4h-117.1z" fill="#338ced"/>
+<text x="259.1" y="111.0" font-size="14" font-weight="700" text-anchor="start" fill="#efefef">3.3</text>
+<path d="M130 118h556.0a4 4 0 0 1 4 4v12a4 4 0 0 1 -4 4h-556.0z" fill="#5b636e"/>
+<text x="698.0" y="133.0" font-size="14" font-weight="400" text-anchor="start" fill="#9c9c9c">15.4</text>
+<text x="852.0" y="127.0" font-size="28" font-weight="700" text-anchor="end" fill="#efefef">4.6×</text>
+<text x="116.0" y="186.0" font-size="15" font-weight="400" text-anchor="end" fill="#efefef">论文摘要</text>
+<path d="M130 158h86.2a4 4 0 0 1 4 4v12a4 4 0 0 1 -4 4h-86.2z" fill="#338ced"/>
+<text x="228.2" y="173.0" font-size="14" font-weight="700" text-anchor="start" fill="#efefef">2.5</text>
+<path d="M130 180h382.2a4 4 0 0 1 4 4v12a4 4 0 0 1 -4 4h-382.2z" fill="#5b636e"/>
+<text x="524.2" y="195.0" font-size="14" font-weight="400" text-anchor="start" fill="#9c9c9c">10.6</text>
+<text x="852.0" y="189.0" font-size="28" font-weight="700" text-anchor="end" fill="#efefef">4.3×</text>
+<text x="116.0" y="248.0" font-size="15" font-weight="400" text-anchor="end" fill="#efefef">技术博客</text>
+<path d="M130 220h103.3a4 4 0 0 1 4 4v12a4 4 0 0 1 -4 4h-103.3z" fill="#338ced"/>
+<text x="245.3" y="235.0" font-size="14" font-weight="700" text-anchor="start" fill="#efefef">3.0</text>
+<path d="M130 242h330.9a4 4 0 0 1 4 4v12a4 4 0 0 1 -4 4h-330.9z" fill="#5b636e"/>
+<text x="472.9" y="257.0" font-size="14" font-weight="400" text-anchor="start" fill="#9c9c9c">9.2</text>
+<text x="852.0" y="251.0" font-size="28" font-weight="700" text-anchor="end" fill="#efefef">3.1×</text>
+<text x="116.0" y="310.0" font-size="15" font-weight="400" text-anchor="end" fill="#efefef">推文</text>
+<path d="M130 282h52.7a4 4 0 0 1 4 4v12a4 4 0 0 1 -4 4h-52.7z" fill="#338ced"/>
+<text x="194.7" y="297.0" font-size="14" font-weight="700" text-anchor="start" fill="#efefef">1.6</text>
+<path d="M130 304h74.2a4 4 0 0 1 4 4v12a4 4 0 0 1 -4 4h-74.2z" fill="#5b636e"/>
+<text x="216.2" y="319.0" font-size="14" font-weight="400" text-anchor="start" fill="#9c9c9c">2.2</text>
+<text x="852.0" y="313.0" font-size="28" font-weight="700" text-anchor="end" fill="#efefef">1.4×</text>
+</svg>
