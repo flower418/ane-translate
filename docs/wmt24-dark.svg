@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 376" role="img" aria-label="WMT24 英译中 COMET 得分：本项目 85.4，GPT-4 84.8，Claude 3.5 84.9" font-family="-apple-system,BlinkMacSystemFont,PingFang SC,Microsoft YaHei,Noto Sans CJK SC,Segoe UI,sans-serif">
 <rect width="880" height="376" rx="12" fill="#0d1117"/>
-<text x="28.0" y="42.0" font-size="22" font-weight="700" text-anchor="start" fill="#efefef">WMT24 英译中：一台笔记本，超过 GPT-4 和 Claude 3.5</text>
-<text x="28.0" y="66.0" font-size="14" font-weight="400" text-anchor="start" fill="#9c9c9c">COMET 得分，997 段全集，各系统用的是 2024 年参赛时的译文</text>
+<text x="28.0" y="42.0" font-size="22" font-weight="700" text-anchor="start" fill="#efefef">WMT24 英译中得分超过 GPT-4 和 Claude 3.5</text>
+<text x="28.0" y="66.0" font-size="14" font-weight="400" text-anchor="start" fill="#9c9c9c">COMET，越高越好</text>
 <line x1="160.0" x2="160.0" y1="88" y2="340" stroke="#2b3138"/>
 <text x="160.0" y="360.0" font-size="13" font-weight="400" text-anchor="middle" fill="#9c9c9c">82</text>
 <line x1="286.0" x2="286.0" y1="88" y2="340" stroke="#2b3138"/>
