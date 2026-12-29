@@ -4,6 +4,8 @@
 
 使用腾讯的 7B 翻译模型 Hy-MT3。我们为 M4 芯片重写了推理引擎，使其得到大幅提速。
 
+<img src="docs/demo.gif" width="640" alt="在 arXiv 页面上按一下 Control，译文出现在摘要下面">
+
 ## 速度
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="docs/speed-dark.svg"><img src="docs/speed-light.svg" alt="首字延时和全文用时"></picture>
